@@ -55,6 +55,10 @@ cleaner-than-this-excuse keys are escalation plus proof.
   physical evidence (keys that went through the wash) and then
   undercuts the speaker — the keys are cleaner than the excuse
   being texted. The consequence lands last, in one breath.
+- Revision note: an earlier draft ended "my keys are now the
+  cleanest thing I own" (142 characters). "Cleaner than this
+  excuse" (146 of 160) won the revision: it turns the evidence
+  against the speaker and closes the joke on the text itself.
 
 ## How it works
 

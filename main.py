@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write one funny Monday-morning excuse line to entry.txt."""
+"""Write one funny Monday-morning excuse line to entry.txt.
+
+Gate: UTF-8 text of 1-160 characters, one line, not only whitespace.
+The winning line (146 characters) was picked specificity-first; see
+README.md for the candidates and the receipt + escalation check.
+"""
 
 import os
 from pathlib import Path
